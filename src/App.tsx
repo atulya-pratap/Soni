@@ -26,10 +26,10 @@ const INITIAL_MEMORIES = [
   {
     id: 1,
     code: 'MEMORY 01',
-    title: 'Your smile is contagious.',
-    subtitle: 'Chapter I of the Royal Archives',
-    caption: 'You have a way of making ordinary moments feel special.',
-    date: 'The First Royal Chronicle',
+    title: 'Class 6 se 8 tak ka safar.',
+    subtitle: 'School Days',
+    caption: 'School ke woh din, same class, aur woh sab random memories jo aaj bhi yaad aati hain.',
+    date: 'Class 6 – 8',
     position: { x: -8.6, y: 4.5, z: 18, rotY: Math.PI / 2 },
     viewPos: { x: -3.2, y: 4.4, z: 18 },
     themeColors: ['#4a0e1e', '#d4af37', '#f8bbd0'],
@@ -39,10 +39,10 @@ const INITIAL_MEMORIES = [
   {
     id: 2,
     code: 'MEMORY 02',
-    title: 'You are incredibly intelligent.',
-    subtitle: 'Chapter II of the Royal Archives',
-    caption: 'Never forget how brilliant that mind of yours is.',
-    date: 'Golden Afternoon Echoes',
+    title: 'Full "I don\'t give a f***" energy.',
+    subtitle: 'Unbothered Queen',
+    caption: 'Duniya kuch bhi bole, Soni ko koi farak nahi padta. Apne hi zone mein rehna aur kisi ki tension na lena — that\'s your trademark.',
+    date: 'Zero Tension',
     position: { x: 8.6, y: 4.5, z: 12, rotY: -Math.PI / 2 },
     viewPos: { x: 3.2, y: 4.4, z: 12 },
     themeColors: ['#2c1810', '#e8b4bc', '#f3e5ab'],
@@ -52,10 +52,10 @@ const INITIAL_MEMORIES = [
   {
     id: 3,
     code: 'MEMORY 03',
-    title: 'You are a whole princess.',
-    subtitle: 'Chapter III of the Royal Archives',
-    caption: 'A little sass, a lot of grace, and endless charm. 👑',
-    date: 'The Sweetest Decree',
+    title: 'Rakhi wala bond. 🧵',
+    subtitle: 'Official Rakhi Sister',
+    caption: 'Classmates hone ke saath tune Rakhi bhi baandhi thi — matlab official behen-bhai license mil gaya tha tabhi se, chahe kitna bhi lad lein.',
+    date: 'Rakhi Memories',
     position: { x: -8.6, y: 4.5, z: 4, rotY: Math.PI / 2 },
     viewPos: { x: -3.2, y: 4.4, z: 4 },
     themeColors: ['#3b0a18', '#f48fb1', '#fff8e7'],
@@ -65,11 +65,10 @@ const INITIAL_MEMORIES = [
   {
     id: 4,
     code: 'MEMORY 04',
-    title: 'You are prettier than you realise.',
-    subtitle: 'Chapter IV of the Royal Archives',
-    caption:
-      'And it’s not just about your appearance. "One thing I genuinely admire about you is your maturity. The way you understand things, handle situations and see beyond the obvious is something worth appreciating. You have a thoughtful side that makes you wiser than you probably give yourself credit for. Never lose that." 💗',
-    date: 'Timeless Horizons',
+    title: 'Unfiltered aur real.',
+    subtitle: 'No Fake Vibes',
+    caption: 'Fake banne ka koi scene hi nahi. Jo dil mein hai woh seedha muh pe. Isliye teri vibe sabse alag aur genuine lagti hai.',
+    date: '100% Real',
     position: { x: 8.6, y: 4.5, z: -4, rotY: -Math.PI / 2 },
     viewPos: { x: 3.2, y: 4.4, z: -4 },
     themeColors: ['#4a1525', '#d4af37', '#fce4ec'],
@@ -79,10 +78,10 @@ const INITIAL_MEMORIES = [
   {
     id: 5,
     code: 'MEMORY 05',
-    title: 'You are effortlessly charming.',
-    subtitle: 'Chapter V of the Royal Archives',
-    caption: 'You don’t even realise how lovely your presence is.',
-    date: 'Forever & Always',
+    title: '22 December — Tera Din! 🎂',
+    subtitle: 'Birthday Special',
+    caption: 'Aaj tera birthday hai, Soni. Thoda sa celebrate kar le, aaj ke din toh full party banti hai!',
+    date: '22 December',
     position: { x: -8.6, y: 4.5, z: -12.5, rotY: Math.PI / 2 },
     viewPos: { x: -3.2, y: 4.4, z: -12.5 },
     themeColors: ['#2a0812', '#e6c65a', '#f8bbd0'],
@@ -94,25 +93,25 @@ const INITIAL_MEMORIES = [
 const GARDEN_PLAQUES = [
   {
     id: 'plaque-1',
-    title: 'FIRST ROYAL INSCRIPTION',
-    quote: 'Your presence makes ordinary moments special.',
-    subtext: 'Engraved in the Western Rose Arbor',
+    title: 'NOTE 01',
+    quote: 'Class 6 to 8 ke baad bhi yaadein wahi ki wahi hain.',
+    subtext: 'Purane school days ki yaad mein',
     position: { x: -3.8, y: 1.5, z: -49 },
     viewPos: { x: -1.2, y: 2.3, z: -46.5 }
   },
   {
     id: 'plaque-2',
-    title: 'SECOND ROYAL INSCRIPTION',
-    quote: 'Some people bring their own sunshine.',
-    subtext: 'Engraved beside the Imperial Fountain',
+    title: 'NOTE 02',
+    quote: 'Zero drama, zero stress — bas apni marzi ki maalik.',
+    subtext: 'Soni ka classic attitude',
     position: { x: 3.8, y: 1.5, z: -63 },
     viewPos: { x: 1.2, y: 2.3, z: -60.5 }
   },
   {
     id: 'plaque-3',
-    title: 'THIRD ROYAL INSCRIPTION',
-    quote: 'Every rose has its own story.',
-    subtext: 'Engraved at the Sovereign Terrace',
+    title: 'NOTE 03',
+    quote: 'Rakhi baandh ke phansa diya, ab zindagi bhar jhelna padega!',
+    subtext: 'Happy 22 December, Soni',
     position: { x: -3.8, y: 1.5, z: -76 },
     viewPos: { x: -1.2, y: 2.3, z: -73.5 }
   }
@@ -121,75 +120,75 @@ const GARDEN_PLAQUES = [
 const SCENE_WAYPOINTS = [
   {
     id: 'exterior',
-    label: 'I. Palace Exterior',
-    shortLabel: 'Exterior',
+    label: 'I. Outside',
+    shortLabel: 'Start',
     pos: { x: 0, y: 3.6, z: 72 },
     lookAt: { x: 0, y: 7.5, z: 32 },
-    description: 'The Grand Courtyard of The Disney Regency at golden sunset.'
+    description: '22 December — Soni ka birthday surprise shuru hota hai.'
   },
   {
     id: 'entrance',
-    label: 'II. Grand Entrance',
+    label: 'II. Main Gate',
     shortLabel: 'Doors',
     pos: { x: 0, y: 3.3, z: 44.5 },
     lookAt: { x: 0, y: 4.2, z: 35 },
-    description: 'The ceremonial carved walnut doors of the palace.'
+    description: 'Andar aane ke liye gate kholo.'
   },
   {
     id: 'gallery',
-    label: 'III. Royal Gallery',
+    label: 'III. Hallway',
     shortLabel: 'Gallery',
     pos: { x: 0, y: 3.4, z: 26 },
     lookAt: { x: 0, y: 4.0, z: 0 },
-    description: 'The grand colonnade illuminated by crystal chandeliers.'
+    description: 'Chalo andar chalte hain, aage memories lagi hain.'
   },
   {
     id: 'memories',
-    label: 'IV. Memory Gallery',
+    label: 'IV. Memories',
     shortLabel: 'Memories',
     pos: { x: 0, y: 3.4, z: 12 },
     lookAt: { x: -8.6, y: 4.4, z: 11 },
-    description: 'Five cherished royal frames holding personalized memories.'
+    description: 'Class 6 to 8, Rakhi, aur teri classic vibe ke 5 frames.'
   },
   {
     id: 'portrait',
-    label: 'V. Portrait Hall',
+    label: 'V. Spotlight',
     shortLabel: 'Portrait',
     pos: { x: 0, y: 3.4, z: -21.5 },
     lookAt: { x: 0, y: 4.8, z: -30 },
-    description: 'The Sovereign Rotunda featuring Soni’s centerpiece portrait.'
+    description: 'Aaj ki birthday girl Soni ka main frame.'
   },
   {
     id: 'garden',
-    label: 'VI. Rose Garden',
-    shortLabel: 'Rose Garden',
+    label: 'VI. Garden',
+    shortLabel: 'Garden',
     pos: { x: 0, y: 3.2, z: -45 },
     lookAt: { x: 0, y: 3.0, z: -68 },
-    description: 'Sunlit rose arches, floating petals, and engraved golden plaques.'
+    description: 'Thoda garden walk aur 3 chhote notes.'
   },
   {
     id: 'letter',
-    label: 'VII. Royal Letter',
+    label: 'VII. Birthday Note',
     shortLabel: 'Letter',
     pos: { x: 0, y: 2.9, z: -83.5 },
     lookAt: { x: 0, y: 1.9, z: -88.5 },
-    description: 'An antique writing desk bearing a wax-sealed royal decree.'
+    description: 'Ek chhota sa birthday letter rakha hai desk pe.'
   },
   {
     id: 'crown',
-    label: 'VIII. Crown Ceremony',
+    label: 'VIII. Birthday Crown',
     shortLabel: 'Crown',
     pos: { x: 0, y: 3.1, z: -96.5 },
     lookAt: { x: 0, y: 2.9, z: -102.5 },
-    description: 'The Royal Pavilion where Princess Soni claims her birthday crown.'
+    description: 'Aaj ki boss toh tu hi hai — crown lele!'
   },
   {
     id: 'reveal',
-    label: 'IX. Royal Reveal',
+    label: 'IX. Fireworks',
     shortLabel: 'Finale',
     pos: { x: 0, y: 19.5, z: -134 },
     lookAt: { x: 0, y: 12.5, z: 28 },
-    description: 'The grand finale overlooking the palace and rose kingdom.'
+    description: 'Happy Birthday Soni! 22 December fireworks finale.'
   }
 ];
 
@@ -723,7 +722,7 @@ function createRoyalPortraitTexture(loadedImg = null) {
 
     ctx.fillStyle = '#f3e5ab';
     ctx.font = 'italic 20px Georgia, serif';
-    ctx.fillText('Her Royal Highness', 300, 425);
+    ctx.fillText('22 December • Birthday Girl', 300, 425);
   }
 
   ctx.fillStyle = 'rgba(24, 4, 10, 0.95)';
@@ -735,15 +734,15 @@ function createRoyalPortraitTexture(loadedImg = null) {
   ctx.fillStyle = '#d4af37';
   ctx.font = '600 18px Cinzel, Georgia, serif';
   ctx.textAlign = 'center';
-  ctx.fillText('HER ROYAL HIGHNESS', 300, 658);
+  ctx.fillText('22 DECEMBER • BIRTHDAY GIRL', 300, 658);
 
   ctx.fillStyle = '#fdfbf7';
   ctx.font = 'bold 28px Cinzel, Georgia, serif';
-  ctx.fillText('PRINCESS SONI', 300, 696);
+  ctx.fillText('SONI', 300, 696);
 
   ctx.fillStyle = '#e8b4bc';
   ctx.font = 'italic 19px "Cormorant Garamond", Georgia, serif';
-  ctx.fillText('Tap to Inspect Royal Portrait', 300, 724);
+  ctx.fillText('Tap to open photo', 300, 724);
 
   const tex = new THREE.CanvasTexture(canvas);
   tex.colorSpace = THREE.SRGBColorSpace;
@@ -958,11 +957,11 @@ async function generateRoyalCertificate(portraitUrl) {
       ctx.textAlign = 'center';
       ctx.fillStyle = '#7a091e';
       ctx.font = 'bold 24px Cinzel, Georgia, serif';
-      ctx.fillText('THE DISNEY REGENCY', 600, 315);
+      ctx.fillText('22 DECEMBER BIRTHDAY SPECIAL', 600, 315);
 
       ctx.fillStyle = '#8b6a15';
       ctx.font = '600 18px Cinzel, Georgia, serif';
-      ctx.fillText('OFFICIAL ROYAL BIRTHDAY PROCLAMATION', 600, 354);
+      ctx.fillText('OFFICIAL BIRTHDAY CERTIFICATE', 600, 354);
 
       // Divider rule
       ctx.strokeStyle = '#c59b27';
@@ -1017,21 +1016,21 @@ async function generateRoyalCertificate(portraitUrl) {
 
       ctx.fillStyle = '#5c3a21';
       ctx.font = 'italic 30px "Cormorant Garamond", Georgia, serif';
-      ctx.fillText('By decree of the Golden Court, it is hereby proclaimed that', 600, 888);
+      ctx.fillText('Class 6 to 8 ke baad se leke aaj tak, it is hereby declared that', 600, 888);
 
       ctx.fillStyle = '#3b0a18';
       ctx.font = 'bold 54px Cinzel, Georgia, serif';
-      ctx.fillText('PRINCESS SONI', 600, 962);
+      ctx.fillText('SONI', 600, 962);
 
       ctx.fillStyle = '#7a091e';
       ctx.font = '600 22px Cinzel, Georgia, serif';
-      ctx.fillText('HER ROYAL HIGHNESS • SOVEREIGN OF THE ROSE KINGDOM', 600, 1006);
+      ctx.fillText('BIRTHDAY GIRL • ZERO-FUCKS-GIVEN QUEEN', 600, 1006);
 
       ctx.fillStyle = '#2c1810';
       ctx.font = 'italic 31px "Cormorant Garamond", Georgia, serif';
       wrapCanvasText(
         ctx,
-        'has claimed her rightful crown in recognition of her radiant smile, unmistakable brilliance, effortless grace, and thoughtful heart.',
+        'deserves all the cake, happiness, aur full chill vibes on her birthday. Rakhi wali behen ho ke bhi sabse cool classmate!',
         600,
         1078,
         820,
@@ -1052,8 +1051,8 @@ async function generateRoyalCertificate(portraitUrl) {
       ctx.stroke();
       ctx.fillStyle = '#f3e5ab';
       ctx.font = 'bold 18px Cinzel, Georgia, serif';
-      ctx.fillText('ROYAL', 0, -6);
-      ctx.fillText('SEAL', 0, 18);
+      ctx.fillText('22 DEC', 0, -6);
+      ctx.fillText('BDAY', 0, 18);
       ctx.restore();
 
       // Date & Signature bottom right
@@ -1065,7 +1064,7 @@ async function generateRoyalCertificate(portraitUrl) {
       ctx.fillStyle = '#5c3a21';
       ctx.font = 'italic 26px "Cormorant Garamond", Georgia, serif';
       ctx.textAlign = 'right';
-      ctx.fillText('Sealed in Golden Light', 970, 1318);
+      ctx.fillText('With best wishes,', 970, 1318);
       ctx.strokeStyle = '#8b6a15';
       ctx.lineWidth = 1.5;
       ctx.beginPath();
@@ -1074,10 +1073,10 @@ async function generateRoyalCertificate(portraitUrl) {
       ctx.stroke();
       ctx.fillStyle = '#3b0a18';
       ctx.font = 'bold 24px Cinzel, Georgia, serif';
-      ctx.fillText('YOUR ROYAL KINGDOM', 970, 1372);
+      ctx.fillText('CLASS 6-8 & RAKHI BHAI', 970, 1372);
       ctx.fillStyle = '#7a091e';
       ctx.font = '600 18px Cinzel, Georgia, serif';
-      ctx.fillText(`HAPPY BIRTHDAY • ${dateStr.toUpperCase()}`, 970, 1404);
+      ctx.fillText(`22 DECEMBER • ${dateStr.toUpperCase()}`, 970, 1404);
 
       resolve(canvas.toDataURL('image/png'));
     };
@@ -1288,7 +1287,7 @@ export default function App() {
       const dataUrl = await generateRoyalCertificate(shrutiPortraitUrl);
       const a = document.createElement('a');
       a.href = dataUrl;
-      a.download = 'Princess-Soni-Royal-Birthday-Certificate.png';
+      a.download = 'Soni-Birthday-Certificate-22Dec.png';
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -3203,7 +3202,7 @@ export default function App() {
         if (!sc.doorsOpening && cz > 36 && cz < 50) {
           detected = {
             type: 'doors',
-            title: 'Welcome, Your Highness.',
+            title: 'Welcome, Soni!',
             subtitle: 'The doors are waiting for you.',
             buttonText: 'OPEN THE DOORS'
           };
@@ -3227,9 +3226,9 @@ export default function App() {
         if (!detected && Math.hypot(cx - 0, cz - -26) < 8.5) {
           detected = {
             type: 'portrait',
-            title: 'Some princesses wear tikas too.',
-            subtitle: 'The Sovereign Portrait of Princess Soni',
-            buttonText: 'INSPECT ROYAL PORTRAIT'
+            title: 'Birthday Girl Soni',
+            subtitle: 'Aaj ki star — tap to view photo',
+            buttonText: 'OPEN PHOTO'
           };
         }
 
@@ -3242,7 +3241,7 @@ export default function App() {
                 plaque: pl,
                 title: pl.title,
                 subtitle: `"${pl.quote}"`,
-                buttonText: 'READ ROYAL PLAQUE'
+                buttonText: 'READ NOTE'
               };
             }
           });
@@ -3251,18 +3250,18 @@ export default function App() {
         if (!detected && Math.hypot(cx - 0, cz - -85.5) < 6.8) {
           detected = {
             type: 'letter',
-            title: 'TO: HER ROYAL HIGHNESS SONI',
-            subtitle: 'A wax-sealed royal letter rests upon the writing desk.',
-            buttonText: 'OPEN ROYAL LETTER'
+            title: 'FOR: SONI',
+            subtitle: 'Desk pe ek birthday letter rakha hai.',
+            buttonText: 'OPEN LETTER'
           };
         }
 
         if (!detected && Math.hypot(cx - 0, cz - -99) < 7.8) {
           detected = {
             type: 'crown',
-            title: 'Every princess deserves her crown.',
-            subtitle: 'The Royal Pavilion of Princess Soni',
-            buttonText: 'CLAIM YOUR CROWN'
+            title: 'Aaj ki boss toh tu hi hai.',
+            subtitle: '22 December Birthday Crown',
+            buttonText: 'CLAIM CROWN'
           };
         }
 
@@ -3364,11 +3363,11 @@ export default function App() {
       <div className="min-h-screen bg-[#24050e] text-[#fdfbf7] flex flex-col items-center justify-center p-8 text-center font-editorial">
         <Crown className="w-16 h-16 text-[#d4af37] mb-4 animate-crown-float" />
         <h1 className="font-display text-3xl font-bold tracking-[0.15em] text-[#f3e5ab] mb-2">
-          THE DISNEY REGENCY
+          HAPPY BIRTHDAY SONI
         </h1>
         <p className="max-w-md text-lg text-[#e8b4bc]">
-          Happy Birthday, Your Highness Soni! Please enable hardware acceleration (WebGL) in
-          your browser to explore your 3D Royal Palace.
+          Happy Birthday, Soni! Please enable hardware acceleration (WebGL) in your browser to
+          open your 3D birthday surprise.
         </p>
       </div>
     );
@@ -3434,18 +3433,18 @@ export default function App() {
             </div>
 
             <p className="font-display text-[10px] sm:text-xs tracking-[0.34em] uppercase text-[#e8b4bc] mb-2">
-              A Royal Birthday Dedication
+              22 December • Birthday Special
             </p>
             <h1 className="font-display text-2xl sm:text-5xl font-bold tracking-[0.14em] text-[#f3e5ab] mb-2 drop-shadow-[0_2px_18px_rgba(212,175,55,0.28)]">
-              THE DISNEY REGENCY
+              HAPPY BIRTHDAY SONI
             </h1>
             <p className="text-lg sm:text-2xl italic text-[#d8a7b1] mb-6 sm:mb-8">
-              A Royal Experience for Princess Soni
+              Class 6–8 Memories • Rakhi Bond • Full Attitude
             </p>
 
             <div className="max-w-xs mx-auto mb-6 sm:mb-8">
               <div className="flex items-center justify-between font-display text-[10px] sm:text-xs tracking-[0.22em] text-[#f3e5ab]/85 uppercase mb-2">
-                <span>{loadingProgress >= 100 ? 'Your palace awaits' : 'Preparing your palace...'}</span>
+                <span>{loadingProgress >= 100 ? 'Ready hai sab!' : 'Loading surprise...'}</span>
                 <span>{loadingProgress}%</span>
               </div>
               <div className="w-full h-1.5 bg-[#160308] border border-[#d4af37]/40 overflow-hidden rounded-full">
@@ -3462,7 +3461,7 @@ export default function App() {
                 className="btn-royal-gold font-display group relative inline-flex items-center gap-2 sm:gap-3 px-7 sm:px-9 py-3.5 sm:py-4 text-[#1f040b] font-bold tracking-[0.2em] text-xs sm:text-sm uppercase rounded-sm shadow-[0_0_35px_rgba(212,175,55,0.45)] hover:scale-[1.03] active:scale-[0.98] cursor-pointer"
               >
                 <Sparkles className="w-4 h-4 text-[#24050e]" />
-                <span>Enter the Palace</span>
+                <span>Enter Inside</span>
                 <Sparkles className="w-4 h-4 text-[#24050e]" />
               </button>
 
@@ -3471,12 +3470,12 @@ export default function App() {
                 className="font-display inline-flex items-center gap-1.5 px-4 py-1.5 text-[10px] sm:text-[11px] tracking-[0.22em] uppercase text-[#f3e5ab]/80 hover:text-[#fdfbf7] border-b border-transparent hover:border-[#d4af37]/70 transition cursor-pointer"
               >
                 <Play className="w-3 h-3 text-[#d4af37]" />
-                <span>Or Sit Back for a Guided Tour</span>
+                <span>Or Watch the Auto Tour</span>
               </button>
             </div>
 
             <p className="mt-6 text-xs sm:text-sm italic text-[#e8b4bc]/75">
-              I hope your wait will be worth it.
+              Chalo andar dekhte hain kya banaya hai.
             </p>
           </div>
         </div>
@@ -3486,10 +3485,10 @@ export default function App() {
       {stage === 'cinematic_intro' && (
         <div className="pointer-events-none fixed inset-x-0 top-20 z-30 flex flex-col items-center text-center px-4 animate-royal-fade-up">
           <p className="font-display text-[11px] tracking-[0.38em] uppercase text-[#f3e5ab] mb-1 drop-shadow">
-            THE DISNEY REGENCY
+            22 DECEMBER
           </p>
           <h2 className="text-2xl sm:text-4xl italic text-[#fdfbf7] drop-shadow-[0_4px_20px_rgba(0,0,0,0.8)]">
-            Welcome home, Your Highness...
+            Happy Birthday, Soni!
           </h2>
         </div>
       )}
@@ -3505,7 +3504,7 @@ export default function App() {
             </div>
             <div className="truncate">
               <div className="font-display text-[11px] sm:text-sm font-bold tracking-[0.15em] sm:tracking-[0.2em] text-[#f3e5ab] uppercase truncate">
-                The Disney Regency
+                Soni’s Birthday • 22 Dec
               </div>
               <div className="text-xs sm:text-[13px] text-[#e8b4bc] italic hidden sm:block truncate">
                 {SCENE_WAYPOINTS.find((w) => w.id === activeWaypoint)?.description}
@@ -3768,7 +3767,7 @@ export default function App() {
               <div className="p-5 sm:p-8 flex flex-col justify-between bg-gradient-to-br from-[#2b0712] to-[#190309]">
                 <div>
                   <div className="font-display text-[10px] sm:text-[11px] tracking-[0.28em] uppercase text-[#d4af37] mb-1">
-                    The Royal Gallery of Memories
+                    School Days & Memories
                   </div>
                   <div className="font-display text-xs tracking-[0.18em] text-[#e8b4bc] mb-3">
                     {currentMemory.code}
@@ -3841,10 +3840,10 @@ export default function App() {
             </button>
 
             <p className="font-display text-[11px] tracking-[0.32em] uppercase text-[#d4af37] mb-1">
-              The Royal Portrait Hall
+              22 December • Birthday Girl
             </p>
             <h3 className="text-2xl sm:text-3xl font-bold text-[#f3e5ab] italic mb-5">
-              "Some princesses wear tikas too."
+              "Apne hi attitude mein mast, zero tension."
             </h3>
 
             <div className="mx-auto w-56 h-72 sm:w-64 sm:h-80 p-1.5 border-2 border-[#d4af37] bg-[#1a040a] rounded-sm shadow-[0_0_40px_rgba(212,175,55,0.35)] mb-6">
@@ -3852,7 +3851,7 @@ export default function App() {
                 {shrutiPortraitUrl ? (
                   <img
                     src={shrutiPortraitUrl}
-                    alt="Princess Soni Royal Portrait"
+                    alt="Soni Birthday Portrait"
                     onError={handleImgError}
                     className="w-full h-full object-cover"
                   />
@@ -3860,10 +3859,10 @@ export default function App() {
                   <div className="p-4 text-center">
                     <Crown className="w-12 h-12 text-[#f3e5ab] mx-auto mb-2" />
                     <p className="font-display text-base font-bold text-[#fdfbf7]">
-                      HER ROYAL HIGHNESS
+                      22 DECEMBER
                     </p>
                     <p className="font-display text-lg font-bold text-[#d4af37] mb-2">
-                      PRINCESS SONI
+                      BIRTHDAY GIRL SONI
                     </p>
                   </div>
                 )}
@@ -3878,7 +3877,7 @@ export default function App() {
                 }}
                 className="font-display w-full sm:w-auto px-6 py-2.5 border border-[#d4af37] text-[#f3e5ab] text-[11px] tracking-[0.22em] uppercase rounded-sm hover:bg-[#d4af37] hover:text-[#1a040a] transition cursor-pointer"
               >
-                Enter the Rose Garden →
+                Walk to the Garden →
               </button>
             </div>
           </div>
@@ -3932,7 +3931,7 @@ export default function App() {
                 }}
                 className="btn-royal-gold font-display px-6 py-2.5 text-[#1a040a] font-bold text-[11px] tracking-[0.2em] uppercase rounded-sm shadow-lg cursor-pointer"
               >
-                Go to the Royal Letter →
+                Go to the Birthday Letter →
               </button>
             )}
           </div>
@@ -3962,13 +3961,13 @@ export default function App() {
               </button>
 
               <p className="font-display text-[11px] tracking-[0.34em] uppercase text-[#d4af37] mb-2">
-                By Royal Courier
+                22 December Special
               </p>
               <h3 className="font-display text-lg sm:text-xl font-bold tracking-[0.14em] text-[#f3e5ab] mb-1">
-                TO: HER ROYAL HIGHNESS SONI
+                TO: SONI
               </h3>
               <p className="text-base italic text-[#e8b4bc] mb-7">
-                A sealed royal decree awaits your touch.
+                Ek chhota sa birthday note hai tere liye.
               </p>
 
               <button
@@ -3976,16 +3975,16 @@ export default function App() {
                 className={`mx-auto w-24 h-24 rounded-full bg-gradient-to-br from-[#9e0b26] via-[#7a091e] to-[#4b0310] border-2 border-[#d4af37] flex flex-col items-center justify-center text-[#f3e5ab] cursor-pointer ${
                   letterPhase === 'breaking' ? 'animate-seal-crack' : 'animate-seal-pulse'
                 }`}
-                title="Break the Royal Wax Seal"
+                title="Open Birthday Letter"
               >
                 <Crown className="w-9 h-9 text-[#f3e5ab]" />
                 <span className="font-display text-[9px] tracking-[0.2em] uppercase mt-0.5">
-                  Break Seal
+                  Open
                 </span>
               </button>
 
               <p className="mt-6 font-display text-[10px] tracking-[0.26em] uppercase text-[#f3e5ab]/70">
-                {letterPhase === 'breaking' ? 'Unfurling parchment...' : 'Tap the wax seal to open'}
+                {letterPhase === 'breaking' ? 'Opening letter...' : 'Tap to open'}
               </p>
             </div>
           ) : (
@@ -4011,7 +4010,7 @@ export default function App() {
                   <Crown className="w-6 h-6 sm:w-7 sm:h-7 text-[#f3e5ab]" />
                 </div>
                 <p className="font-display text-[10px] sm:text-[11px] tracking-[0.28em] uppercase text-[#7a091e] font-bold text-center">
-                  TO: HER ROYAL HIGHNESS SONI
+                  TO: SONI • 22 DECEMBER
                 </p>
               </div>
 
@@ -4020,38 +4019,38 @@ export default function App() {
                   className="animate-letter-line font-bold text-xl sm:text-2xl text-[#4a0e1e]"
                   style={{ animationDelay: '150ms' }}
                 >
-                  Dear Soni,
+                  Hey Soni,
                 </p>
                 <p className="animate-letter-line" style={{ animationDelay: '350ms' }}>
-                  Some people have a way of making even the simplest moments memorable. You're one
-                  of those people.
+                  Happy Birthday! Aaj 22 December hai, toh socha kuch alag aur mast sa banaya jaye
+                  tere liye.
                 </p>
                 <p className="animate-letter-line" style={{ animationDelay: '600ms' }}>
-                  From your thoughtful way of looking at things to your brilliant little mind, from
-                  your quick answers to your wonderfully unpredictable conversations, there's always
-                  something that makes you unmistakably you.
+                  Class 6 se 8 tak saath padhna, school ke woh random din, aur phir tera Rakhi
+                  baandhna — kaafi yaadgaar aur funny memories rahi hain.
                 </p>
                 <p className="animate-letter-line" style={{ animationDelay: '850ms' }}>
-                  And honestly, a birthday as special as yours deserves a royal celebration all its
-                  own!
+                  Aur sabse best cheez teri yeh hai ki tujhe kisi ki faaltu baaton se koi farak
+                  nahi padta. Apna "I don&apos;t give a f***" attitude hamesha aise hi rakhna — wahi
+                  tujhe sabse real aur alag banata hai.
                 </p>
                 <p
                   className="animate-letter-line font-bold text-[#7a091e] text-xl sm:text-2xl py-1 italic"
                   style={{ animationDelay: '1100ms' }}
                 >
-                  Happy Birthday, Your Highness.
+                  Happy Birthday, Soni! 🎂
                 </p>
                 <p className="animate-letter-line" style={{ animationDelay: '1350ms' }}>
-                  May you always have reasons to smile, dreams worth chasing, adventures worth
-                  remembering, and people who remind you how wonderful you are.
+                  Hamesha khush reh, chill maar, aur life mein jo chahiye woh sab mile. Treat baaki
+                  hai abhi!
                 </p>
                 <div
                   className="animate-letter-line pt-3 text-right"
                   style={{ animationDelay: '1600ms' }}
                 >
-                  <p className="italic text-[#5c3a21]">With royal regards,</p>
+                  <p className="italic text-[#5c3a21]">Best wishes,</p>
                   <p className="font-display font-bold text-sm sm:text-base tracking-[0.12em] text-[#4a0e1e] uppercase">
-                    Your Royal Kingdom.
+                    Tera Classmate (6th–8th) &amp; Rakhi Bhai
                   </p>
                 </div>
               </div>
@@ -4066,7 +4065,7 @@ export default function App() {
                   className="font-display w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#4a0e1e] text-[#f3e5ab] border border-[#d4af37] text-[11px] font-bold tracking-[0.18em] uppercase rounded-sm hover:bg-[#3b0a18] shadow-lg transition cursor-pointer"
                 >
                   <Crown className="w-4 h-4 text-[#d4af37]" />
-                  <span>Proceed to Crown Ceremony →</span>
+                  <span>Go Claim Your Crown →</span>
                 </button>
               </div>
             </div>
@@ -4096,17 +4095,17 @@ export default function App() {
 
             <Crown className="w-10 h-10 sm:w-12 sm:h-12 text-[#f3e5ab] mx-auto mb-2 animate-crown-float" />
             <p className="font-display text-[11px] tracking-[0.32em] uppercase text-[#d4af37] mb-1">
-              The Royal Coronation
+              22 December Birthday
             </p>
             <h3 className="font-display text-xl sm:text-2xl font-bold tracking-[0.08em] text-[#fdfbf7] mb-4">
-              Her Royal Highness Soni
+              Happy Birthday Soni
             </h3>
 
             {shrutiPortraitUrl && (
               <div className="mx-auto w-36 h-44 sm:w-44 sm:h-52 p-1 border-2 border-[#d4af37] bg-[#1a040a] rounded-sm mb-4 shadow-[0_0_32px_rgba(212,175,55,0.4)]">
                 <img
                   src={shrutiPortraitUrl}
-                  alt="Princess Soni"
+                  alt="Soni Birthday"
                   onError={handleImgError}
                   className="w-full h-full object-cover"
                 />
@@ -4114,7 +4113,7 @@ export default function App() {
             )}
 
             <p className="text-base sm:text-lg italic text-[#e8b4bc] mb-5">
-              "The crown is yours, Your Highness. May your kingdom forever shine in golden light."
+              "Aaj ki boss tu hai, Soni. Full chill kar aur enjoy kar apna din!"
             </p>
 
             <div className="flex flex-col gap-2.5">
@@ -4122,7 +4121,7 @@ export default function App() {
                 onClick={handleLaunchFinalReveal}
                 className="btn-royal-gold font-display w-full py-3.5 text-[#1a040a] font-bold text-xs tracking-[0.18em] uppercase rounded-sm shadow-[0_0_35px_rgba(243,229,171,0.55)] hover:scale-[1.02] cursor-pointer"
               >
-                Witness the Final Royal Reveal
+                See the Fireworks Finale
               </button>
 
               <button
@@ -4135,7 +4134,7 @@ export default function App() {
                     ? 'Preparing Certificate...'
                     : certStatus === 'saved'
                       ? 'Certificate Saved!'
-                      : 'Save Royal Certificate'}
+                      : 'Save Birthday Certificate'}
                 </span>
               </button>
             </div>
@@ -4159,19 +4158,19 @@ export default function App() {
             </div>
 
             <p className="font-display text-[10px] sm:text-xs tracking-[0.34em] uppercase text-[#e8b4bc] mb-1">
-              The Disney Regency Proclaims
+              22 December Special
             </p>
             <h1 className="font-display text-2xl sm:text-4xl font-bold tracking-[0.14em] text-[#f3e5ab] mb-0.5 drop-shadow">
               HAPPY BIRTHDAY
             </h1>
             <h2 className="font-display text-lg sm:text-2xl font-bold tracking-[0.2em] text-[#fdfbf7] mb-3">
-              PRINCESS SONI
+              SONI
             </h2>
 
             <div className="w-20 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mb-3" />
 
             <p className="text-base sm:text-xl italic text-[#f3e5ab] mb-5">
-              "Your birthday has finally arrived. Stay magical, Your Highness."
+              "Class 6–8 se leke aaj tak — stay real, stay carefree, aur hamesha aise hi rock karti reh!"
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-2.5">
