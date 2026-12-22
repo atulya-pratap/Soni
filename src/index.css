@@ -1,0 +1,245 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #1a040a;
+  font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-display {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes royalFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes royalModalIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes parchmentUnfurl {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.18) translateY(-10px);
+    transform-origin: top center;
+  }
+  65% {
+    opacity: 1;
+    transform: scaleY(1.015) translateY(0);
+    transform-origin: top center;
+  }
+  100% {
+    opacity: 1;
+    transform: scaleY(1) translateY(0);
+    transform-origin: top center;
+  }
+}
+
+@keyframes sealPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 28px rgba(212, 175, 55, 0.35), 0 0 60px rgba(139, 0, 26, 0.45);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 42px rgba(243, 229, 171, 0.55), 0 0 80px rgba(180, 15, 45, 0.6);
+  }
+}
+
+@keyframes sealCrack {
+  0% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+  45% {
+    transform: scale(1.16) rotate(-5deg);
+    opacity: 1;
+    filter: brightness(1.35);
+  }
+  100% {
+    transform: scale(1.55) rotate(8deg);
+    opacity: 0;
+    filter: brightness(1.8);
+  }
+}
+
+@keyframes goldShimmer {
+  0% {
+    background-position: -200% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes crownFloat {
+  0%, 100% {
+    transform: translateY(0px);
+    filter: drop-shadow(0 0 12px rgba(212, 175, 55, 0.45));
+  }
+  50% {
+    transform: translateY(-6px);
+    filter: drop-shadow(0 0 24px rgba(243, 229, 171, 0.8));
+  }
+}
+
+@keyframes letterLineIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tourPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+
+.animate-royal-fade-up {
+  animation: royalFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-royal-modal {
+  animation: royalModalIn 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-parchment-unfurl {
+  animation: parchmentUnfurl 0.72s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-seal-pulse {
+  animation: sealPulse 2.4s ease-in-out infinite;
+}
+
+.animate-seal-crack {
+  animation: sealCrack 0.58s cubic-bezier(0.55, 0.055, 0.675, 0.19) forwards;
+}
+
+.animate-crown-float {
+  animation: crownFloat 3.4s ease-in-out infinite;
+}
+
+.animate-letter-line {
+  opacity: 0;
+  animation: letterLineIn 0.6s ease-out forwards;
+}
+
+.animate-tour-dot {
+  animation: tourPulse 1.4s ease-in-out infinite;
+}
+
+.btn-royal-gold {
+  background: linear-gradient(
+    110deg,
+    #b8860b 0%,
+    #d4af37 30%,
+    #f8eab8 50%,
+    #d4af37 70%,
+    #b8860b 100%
+  );
+  background-size: 220% auto;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-position 0.6s ease;
+}
+
+.btn-royal-gold:hover {
+  background-position: right center;
+  box-shadow: 0 0 42px rgba(243, 229, 171, 0.55);
+}
+
+.corner-flourish {
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: rgba(212, 175, 55, 0.72);
+  pointer-events: none;
+}
+
+.corner-tl {
+  top: 8px;
+  left: 8px;
+  border-top: 2px solid;
+  border-left: 2px solid;
+}
+
+.corner-tr {
+  top: 8px;
+  right: 8px;
+  border-top: 2px solid;
+  border-right: 2px solid;
+}
+
+.corner-bl {
+  bottom: 8px;
+  left: 8px;
+  border-bottom: 2px solid;
+  border-left: 2px solid;
+}
+
+.corner-br {
+  bottom: 8px;
+  right: 8px;
+  border-bottom: 2px solid;
+  border-right: 2px solid;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-royal-fade-up,
+  .animate-royal-modal,
+  .animate-parchment-unfurl,
+  .animate-seal-pulse,
+  .animate-seal-crack,
+  .animate-crown-float,
+  .animate-letter-line,
+  .animate-tour-dot {
+    animation: none !important;
+    opacity: 1 !important;
+  }
+}
