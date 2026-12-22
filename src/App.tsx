@@ -67,7 +67,7 @@ const INITIAL_MEMORIES = [
     code: 'MEMORY 04',
     title: 'Unfiltered aur real.',
     subtitle: 'No Fake Vibes',
-    caption: 'Fake banne ka koi scene hi nahi. Jo dil mein hai woh seedha muh pe. Isliye teri vibe sabse alag aur genuine lagti hai.',
+    caption: 'Fake banne ka koi scene hi nahi. Jo dil mein hai woh seedha muh pe. Isliye tumhari vibe sabse alag aur genuine lagti hai.',
     date: '100% Real',
     position: { x: 8.6, y: 4.5, z: -4, rotY: -Math.PI / 2 },
     viewPos: { x: 3.2, y: 4.4, z: -4 },
@@ -78,9 +78,9 @@ const INITIAL_MEMORIES = [
   {
     id: 5,
     code: 'MEMORY 05',
-    title: '22 December — Tera Din! 🎂',
+    title: '22 December — Tumhara Din! 🎂',
     subtitle: 'Birthday Special',
-    caption: 'Aaj tera birthday hai, Soni. Thoda sa celebrate kar le, aaj ke din toh full party banti hai!',
+    caption: 'Aaj tumhara birthday hai, Soni. Thoda sa celebrate kar lo, aaj ke din toh full party banti hai!',
     date: '22 December',
     position: { x: -8.6, y: 4.5, z: -12.5, rotY: Math.PI / 2 },
     viewPos: { x: -3.2, y: 4.4, z: -12.5 },
@@ -94,7 +94,7 @@ const GARDEN_PLAQUES = [
   {
     id: 'plaque-1',
     title: 'NOTE 01',
-    quote: 'Class 6 to 8 ke baad bhi yaadein wahi ki wahi hain.',
+    quote: 'Class 6 to 8 ke baad bhi yaadein wahi ki wahi hain.Ha aur main nhi bhula yr tumhe😭',
     subtext: 'Purane school days ki yaad mein',
     position: { x: -3.8, y: 1.5, z: -49 },
     viewPos: { x: -1.2, y: 2.3, z: -46.5 }
@@ -180,7 +180,7 @@ const SCENE_WAYPOINTS = [
     shortLabel: 'Crown',
     pos: { x: 0, y: 3.1, z: -96.5 },
     lookAt: { x: 0, y: 2.9, z: -102.5 },
-    description: 'Aaj ki boss toh tu hi hai — crown lele!'
+    description: 'Aaj ki boss toh tum hi ho — crown lelo!'
   },
   {
     id: 'reveal',
@@ -3967,7 +3967,7 @@ export default function App() {
                 TO: SONI
               </h3>
               <p className="text-base italic text-[#e8b4bc] mb-7">
-                Ek chhota sa birthday note hai tere liye.
+                Ek chhota sa birthday note hai tumhare liye.
               </p>
 
               <button
@@ -4030,7 +4030,7 @@ export default function App() {
                   baandhna — kaafi yaadgaar aur funny memories rahi hain.
                 </p>
                 <p className="animate-letter-line" style={{ animationDelay: '850ms' }}>
-                  Aur sabse best cheez teri yeh hai ki tujhe kisi ki faaltu baaton se koi farak
+                  Aur sabse best cheez tumhari yeh hai ki tujhe kisi ki faaltu baaton se koi farak
                   nahi padta. Apna "I don&apos;t give a f***" attitude hamesha aise hi rakhna — wahi
                   tujhe sabse real aur alag banata hai.
                 </p>
@@ -4041,7 +4041,7 @@ export default function App() {
                   Happy Birthday, Soni! 🎂
                 </p>
                 <p className="animate-letter-line" style={{ animationDelay: '1350ms' }}>
-                  Hamesha khush reh, chill maar, aur life mein jo chahiye woh sab mile. Treat baaki
+                  Hamesha khush raho, chill maaro, aur life mein jo chahiye woh sab mile. Treat baaki
                   hai abhi!
                 </p>
                 <div
